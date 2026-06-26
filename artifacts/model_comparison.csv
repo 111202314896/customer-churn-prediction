@@ -1,0 +1,10 @@
+scenario,model,accuracy,precision,recall,f1_score,tn,fp,fn,tp
+03_Tuning_FeatureSelection,Bagging_RandomForest,0.855,0.5142,0.987,0.6761,2111,429,6,454
+03_Tuning_FeatureSelection,Voting_LR_KNN_DT,0.8547,0.5143,0.9391,0.6646,2132,408,28,432
+01_Direct_Baseline,Voting_LR_KNN_DT,0.8563,0.5228,0.7239,0.6071,2236,304,127,333
+02_Preprocessing,Voting_LR_KNN_DT,0.8537,0.5163,0.7217,0.602,2229,311,128,332
+01_Direct_Baseline,Conventional_LogisticRegression,0.754,0.3546,0.737,0.4788,1923,617,121,339
+03_Tuning_FeatureSelection,Conventional_LogisticRegression,0.7497,0.3505,0.7413,0.4759,1908,632,119,341
+02_Preprocessing,Conventional_LogisticRegression,0.748,0.3477,0.7348,0.4721,1906,634,122,338
+01_Direct_Baseline,Bagging_RandomForest,0.8513,0.5449,0.1848,0.276,2469,71,375,85
+02_Preprocessing,Bagging_RandomForest,0.8477,0.513,0.1283,0.2052,2484,56,401,59
